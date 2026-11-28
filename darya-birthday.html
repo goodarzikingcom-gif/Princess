@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Darya’s Birthday Invitation</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+:root{--bg1:#fff6fa;--bg2:#eef2ff;--ink:#4a3a55;--soft:#8a7896;--rose:#e8a3bf;--gold:#c9a24a;--card:rgba(255,255,255,.75);--line:#f0d9e4;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg1:#2a1f35;--bg2:#1c2040;--ink:#f6e9f1;--soft:#c9b6d6;--rose:#e8a3bf;--gold:#e3c374;--card:rgba(255,255,255,.07);--line:#4d3b5e}}
+:root[data-theme="dark"]{--bg1:#2a1f35;--bg2:#1c2040;--ink:#f6e9f1;--soft:#c9b6d6;--gold:#e3c374;--card:rgba(255,255,255,.07);--line:#4d3b5e}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,var(--bg1),var(--bg2));color:var(--ink);font-family:'Cormorant Garamond',Georgia,serif;font-size:1.2rem;line-height:1.6;text-align:center;min-height:100vh}
+main{max-width:640px;margin:0 auto;padding:2rem 1.25rem 3rem}
+.hero svg{width:100%;max-width:420px;height:auto}
+.script{font-family:'Great Vibes','Snell Roundhand',cursive;font-weight:400}
+h1{font-size:clamp(3rem,13vw,5rem);line-height:1.05;margin:.2rem 0;color:var(--gold)}
+.lead{font-size:1.45rem;font-style:italic;color:var(--soft);margin:.5rem 0 1.5rem}
+.who{font-size:2.4rem;margin:0 0 .5rem;color:var(--rose)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:28px 28px 28px 8px;padding:1.5rem 1.25rem;margin:1.25rem 0;backdrop-filter:blur(6px)}
+.card h2{font-size:2.2rem;margin:0 0 .25rem;color:var(--gold)}
+.card .when{font-weight:600;font-size:1.3rem;margin:0 0 .5rem}
+.card p{margin:.3rem 0}
+.swans{display:flex;justify-content:center;gap:1rem;margin:1rem 0}
+.swans svg{width:64px;height:64px}
+.final{font-size:2rem;color:var(--rose);margin-top:2rem;line-height:1.3}
+.music{margin:1.25rem 0 0}
+.music button{font:inherit;background:var(--card);color:var(--ink);border:1px solid var(--gold);border-radius:999px;padding:.4rem 1.2rem;cursor:pointer}
+.music button:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.float{animation:bob 5s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){.float{animation:none}}
+</style>
+</head>
+<body>
+<main>
+  <section class="hero">
+    <!-- Angel halo, wings and a swan -->
+    <svg class="float" viewBox="0 0 420 240" role="img" aria-label="Angel wings with a golden halo and a swan">
+      <ellipse cx="210" cy="30" rx="48" ry="10" fill="none" stroke="var(--gold)" stroke-width="5"/>
+      <g fill="#fff" stroke="var(--rose)" stroke-width="3" stroke-linejoin="round">
+        <path d="M195 120 C150 60 70 40 20 70 C50 80 60 100 40 125 C75 120 90 135 80 160 C115 150 140 165 135 195 C165 180 185 170 198 150 Z"/>
+        <path d="M225 120 C270 60 350 40 400 70 C370 80 360 100 380 125 C345 120 330 135 340 160 C305 150 280 165 285 195 C255 180 235 170 222 150 Z"/>
+      </g>
+      <g fill="none" stroke="var(--rose)" stroke-width="2" opacity=".7">
+        <path d="M185 125 C150 95 100 85 60 95"/><path d="M185 140 C150 120 115 118 85 130"/>
+        <path d="M235 125 C270 95 320 85 360 95"/><path d="M235 140 C270 120 305 118 335 130"/>
+      </g>
+      <path d="M210 205 C190 160 190 120 210 100 C230 120 230 160 210 205Z" fill="var(--gold)" opacity=".35"/>
+    </svg>
+    <p class="lead">You are invited to a princess’s birthday party</p>
+    <h1 class="script">Happy Birthday</h1>
+    <p class="who script">Darya</p>
+    <div class="swans" aria-hidden="true">
+      <svg viewBox="0 0 64 64"><g fill="#fff" stroke="var(--rose)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 44 C14 54 44 56 54 40 C46 42 40 38 38 32 C34 38 20 36 12 44Z"/><path d="M38 32 C46 28 40 12 30 12 C24 12 24 20 30 20" fill="none"/></g><path d="M23 12 L17 14 L24 17Z" fill="var(--gold)"/></svg>
+      <svg viewBox="0 0 64 64" style="transform:scaleX(-1)"><g fill="#fff" stroke="var(--rose)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 44 C14 54 44 56 54 40 C46 42 40 38 38 32 C34 38 20 36 12 44Z"/><path d="M38 32 C46 28 40 12 30 12 C24 12 24 20 30 20" fill="none"/></g><path d="M23 12 L17 14 L24 17Z" fill="var(--gold)"/></svg>
+    </div>
+    <p>Come celebrate with me in a day full of angel wings, swans and cake. Two little plans are waiting for you.</p>
+  </section>
+
+  <section class="card">
+    <h2 class="script">Part One</h2>
+    <p class="when">Sunday, November 29, 2026 at 6:00 PM</p>
+    <p>Madar Hypermarket and Bowling</p>
+    <p>We shop a little, we bowl a lot.</p>
+  </section>
+
+  <section class="card">
+    <h2 class="script">Part Two</h2>
+    <p class="when">Sunday, November 29, 2026 at 7:00 PM</p>
+    <p>Cafe Moderno</p>
+    <p>A stylish meal and birthday cake.</p>
+  </section>
+
+  <p class="final script">I’m so happy you’re coming to my birthday!<br>(Please don’t come without a gift.)</p>
+
+  <div class="music">
+    <!-- MUSIC: put your song file path or URL in the src below, for example src="song.mp3" -->
+    <audio id="song" src="Cowboys and Angels   George Michael.m4a" loop></audio>
+    <button id="play" type="button">Play music</button>
+  </div>
+</main>
+<script>
+// Music placeholder: set the src attribute on #song to enable playback
+var song=document.getElementById('song'),btn=document.getElementById('play');
+btn.addEventListener('click',function(){
+  if(!song.getAttribute('src')){btn.textContent='Music coming soon';return;}
+  if(song.paused){song.play();btn.textContent='Pause music';}else{song.pause();btn.textContent='Play music';}
+});
+</script>
+</body>
+</html>
